@@ -29,7 +29,7 @@
       "reviewed": true,
       "needsReview": false,
       "checkedAt": "2026-10-12T06:05:00.000Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": null
     },
     {
@@ -61,7 +61,7 @@
       "reviewed": true,
       "needsReview": true,
       "checkedAt": "2026-10-12T06:05:00.000Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": null
     },
     {
@@ -421,8 +421,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": null,
       "formats": [],
       "officialURL": null
@@ -987,8 +987,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-01-25T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.ndlp.go.th/hackathon#register",
@@ -1021,8 +1021,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-05-25T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/photo/?fbid=1287349039881258&set=a.563487375600765",
@@ -1051,8 +1051,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-04-09T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.nstda.or.th/spaceeducation/kibo-rpc-2025/?fbclid=IwY2xjawJkRMdleHRuA2FlbQIxMAABHkUA3OOZ8gDqbwfip-ksOI8Xk8xmvtync-3HcgSIvI06OoOBxsn5FUBz_9_O_aem_6pQzjLevO6czEzOORuNTOw",
@@ -1077,14 +1077,12 @@
       "area": "unknown",
       "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
       "tags": [
-        "คอมพิวเตอร์/IT",
-        "ธุรกิจ",
-        "ประกวดนวัตกรรม และสิ่งประดิษฐ์"
+        "คอมพิวเตอร์/IT"
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-03-20T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.cmkl.ac.th/event/beyond-green-ai-for-a-thriving-future-innovation-pitch-competition",
@@ -1096,7 +1094,7 @@
       "organizer": "ดูผู้จัดในประกาศต้นทาง",
       "source": "contestwar",
       "url": "http://contestwar.com/contest/17867",
-      "category": "computer",
+      "category": "creative",
       "kind": "competition",
       "summary": "คณะสหวิทยาการ มหาวิทยาลัยคริสเตียน จัดการแข่งขันทักษะทางวิชาการ ภายใต้โครงการ M.C. Academic Contests 2025 ในวันจันทร์ที่ 10 กุมภาพันธ์ พ.ศ. 2568 เวลา 08.00 – 16.00 ณ มหาวิทยาลัยคริสเตียน โดยมีวัตถุประสงค์เพื่อส่งเสริมและพัฒนาทักษะทางวิชาการและวิชาชีพของนักเรียนที่เข้าร่วมการแข่งข…",
       "levels": [],
@@ -1109,16 +1107,20 @@
       "area": "unknown",
       "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
       "tags": [
-        "คอมพิวเตอร์/IT"
+        "คอมพิวเตอร์/IT",
+        "ธุรกิจ",
+        "ประกวดด้านวิชาการ"
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-01-07T17:00:00.000Z",
-      "formats": [],
+      "formats": [
+        "design"
+      ],
       "officialURL": null,
-      "detailsCheckedAt": "2026-11-28T20:16:49.143Z"
+      "detailsCheckedAt": "2026-12-18T12:58:35.558Z"
     },
     {
       "id": "auto-a3afe36a",
@@ -1147,8 +1149,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-01-04T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://drive.google.com/file/d/1UGQtEcEY1FNBm5R3QmFj07csm1v-DYQ_/view",
@@ -1179,8 +1181,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "performance"
@@ -1213,8 +1215,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/photo?fbid=1486257000170735&set=a.453659543430491",
@@ -1245,8 +1247,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-12-15T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/PSATTH/posts/pfbid09jDYjZJ9wuGSYZ9QgHfxcpb5Xt6HGKfLQNb5QQFcp69d8WRto5ATJ1Qrqe1TwBcJl",
@@ -1275,8 +1277,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-11-05T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.nsm.or.th/nsm/th/node/55754?fbclid=IwY2xjawN5IaRleHRuA2FlbQIxMABicmlkETFNY0Fkc2J1a0U3RmUwVVRBc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrSkDA9310-sqyV0bkKUA9Wu2XPmhJSPqyaQSKD_Z_AD7cvAuhQr4TKr7G86_aem_6gLRA1ROq9bhUCZXSWbIDg",
@@ -1307,8 +1309,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-08-13T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/profile.php?id=61577964853003",
@@ -1341,8 +1343,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-07-29T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/photo/?fbid=1022225653439539&set=a.546680147660761",
@@ -1375,8 +1377,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.nsm.or.th/nsm/th/node/8040",
@@ -1405,8 +1407,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-12-15T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.eventsonlinecenter.com/pttep_teenergy/?fbclid=IwY2xjawOt8S1leHRuA2FlbQIxMABicmlkETEyZUdRMHNwQjQzVXNsZTN6c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHmbpWy7x0SmxlASX143MHLBreQYEJ84x6GlAnDG908yRCg5Nsfh3uhc6n5we_aem_q0PZ91jZLwtVz3x4SJpjUQ",
@@ -1435,8 +1437,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-11-19T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://allied.tu.ac.th/30th/",
@@ -1465,8 +1467,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-08-28T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/ntspacequest/",
@@ -1497,8 +1499,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-08-28T17:00:00.000Z",
       "formats": [
         "design"
@@ -1529,8 +1531,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-07-29T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.tpak.or.th/th/public_details/954",
@@ -1559,8 +1561,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-07-29T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.jumpthailand.com/",
@@ -1589,8 +1591,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-06-25T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://linktr.ee/true_lab",
@@ -1620,8 +1622,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-16T17:00:00.000Z",
       "formats": [
         "video",
@@ -1653,8 +1655,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-06-25T17:00:00.000Z",
       "formats": [
         "animation"
@@ -1681,18 +1683,20 @@
       "area": "unknown",
       "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
       "tags": [
-        "แอนิเมชัน"
+        "ประกวดสื่อ",
+        "ประกวดหนัง/ภาพยนตร์",
+        "ประกวดแอนิเมชั่น"
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-01-05T17:00:00.000Z",
       "formats": [
         "performance"
       ],
       "officialURL": "https://www.nsm.or.th/nsm/th/node/55260",
-      "detailsCheckedAt": "2026-11-29T07:40:05.031Z"
+      "detailsCheckedAt": "2026-12-18T12:58:35.558Z"
     },
     {
       "id": "auto-a3b22201",
@@ -1716,18 +1720,13 @@
       "location": "ดูสถานที่ในประกาศ",
       "area": "unknown",
       "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
-      "tags": [
-        "ประกวดดนตรี/วงดนตรี",
-        "ประกวดร้องเพลง"
-      ],
+      "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-01-30T17:00:00.000Z",
       "formats": [
-        "video",
-        "photo",
         "performance"
       ],
       "officialURL": null,
@@ -1756,8 +1755,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -1788,8 +1787,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -1820,8 +1819,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "video"
@@ -1852,8 +1851,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "performance"
@@ -1888,8 +1887,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "video"
@@ -1925,8 +1924,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -1962,8 +1961,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -1996,8 +1995,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "photo"
@@ -2030,8 +2029,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -2060,8 +2059,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-02T17:00:00.000Z",
       "formats": [
         "photo"
@@ -2090,8 +2089,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-01-25T17:00:00.000Z",
       "formats": [
         "design"
@@ -2129,8 +2128,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-12-17T17:00:00.000Z",
       "formats": [
         "video"
@@ -2163,8 +2162,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-12-16T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/photo/?fbid=1312112380958803&set=a.488674906635892",
@@ -2572,8 +2571,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-12T17:00:00.000Z",
       "formats": [
         "video"
@@ -2604,8 +2603,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "video"
@@ -2636,8 +2635,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "video",
@@ -2669,8 +2668,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "video"
@@ -2701,8 +2700,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-01-25T17:00:00.000Z",
       "formats": [
         "video"
@@ -2733,8 +2732,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-12-17T17:00:00.000Z",
       "formats": [
         "video",
@@ -2773,8 +2772,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-12-15T17:00:00.000Z",
       "formats": [
         "video"
@@ -2805,8 +2804,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-11-09T17:00:00.000Z",
       "formats": [
         "video"
@@ -2844,8 +2843,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-11-09T17:00:00.000Z",
       "formats": [
         "video"
@@ -2876,8 +2875,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-11-05T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.britishcouncil.or.th/ielts-prize-2025",
@@ -2906,8 +2905,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-10-28T17:00:00.000Z",
       "formats": [
         "video"
@@ -2938,8 +2937,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-10-09T17:00:00.000Z",
       "formats": [
         "video",
@@ -2971,8 +2970,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-10-05T17:00:00.000Z",
       "formats": [
         "video"
@@ -3003,8 +3002,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-10-05T17:00:00.000Z",
       "formats": [
         "video"
@@ -3035,8 +3034,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-10-02T17:00:00.000Z",
       "formats": [
         "video"
@@ -3067,8 +3066,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2025-09-22T17:00:00.000Z",
       "formats": [
         "video"
@@ -3099,8 +3098,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -3131,8 +3130,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -3163,8 +3162,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -3195,8 +3194,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -3227,8 +3226,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -3259,8 +3258,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -3295,8 +3294,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-09-04T04:06:11.000Z",
       "formats": [],
       "officialURL": null,
@@ -3327,8 +3326,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-09-04T03:47:01.000Z",
       "formats": [],
       "officialURL": null,
@@ -3357,8 +3356,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-09-04T03:31:31.000Z",
       "formats": [],
       "officialURL": null,
@@ -3586,8 +3585,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-02-11T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://doca.rta.mi.th/news/announcement/2427",
@@ -4467,8 +4466,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": null,
       "formats": [
         "video"
@@ -4499,8 +4498,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": null,
       "formats": [],
       "officialURL": null,
@@ -4529,8 +4528,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": null,
       "formats": [
         "photo"
@@ -4660,8 +4659,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-10-28T08:14:07.000Z",
       "formats": [],
       "officialURL": null,
@@ -4691,8 +4690,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-11-09T05:43:25.000Z",
       "formats": [],
       "officialURL": null,
@@ -4723,8 +4722,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-11-09T04:34:09.000Z",
       "formats": [],
       "officialURL": null,
@@ -4755,8 +4754,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-11-23T08:08:13.000Z",
       "formats": [],
       "officialURL": null,
@@ -4786,8 +4785,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-11-27T03:37:48.000Z",
       "formats": [],
       "officialURL": null,
@@ -4816,8 +4815,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": null,
       "formats": [
         "design"
@@ -4848,8 +4847,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": null,
       "formats": [
         "photo"
@@ -4948,20 +4947,51 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-18T05:35:32.600Z",
-      "fetchedAt": "2026-12-18T05:35:32.600Z",
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
       "publishedAt": "2026-12-16T17:00:00.000Z",
       "formats": [
         "design"
       ],
       "officialURL": "https://isuzuyouthrelations.com/competition_rules_2026.pdf",
       "detailsCheckedAt": "2026-12-17T13:24:40.390Z"
+    },
+    {
+      "id": "auto-1a1df5ea",
+      "title": "ประกาศสิทธิพิเศษสำหรับนักเรียนที่เข้าค่าย 1 สสวท. แต่ไม่เข้าค่าย 2 สสวท.",
+      "organizer": "สอวน. · ดูผู้จัดในประกาศ",
+      "source": "posn",
+      "url": "https://www.posn.or.th/news/31846/",
+      "category": "math",
+      "kind": "camp",
+      "summary": "ประกาศสิทธิพิเศษสำหรับนักเรียนที่เข้าค่าย 1 สสวท. แต่ไม่เข้าค่าย 2 สสวท. ได้เข้าสอบแข่งขันโอลิมปิกวิชาการระดับชาติ ปี 2570 ในสาขาวิชาคณิตศาสตร์ จำนวน 4 คน ดังรายชื่อแนบท้ายประกาศนี้ ประกาศมูลนิธิ สอวน. Download The post ประกาศสิทธิพิเศษสำหรับนักเรียนที่เข้าค่าย 1 สสวท. แต่ไม่เข้า…",
+      "levels": [],
+      "deadline": null,
+      "startDate": null,
+      "endDate": null,
+      "fee": null,
+      "feeNote": "ตรวจสอบค่าใช้จ่ายในประกาศ",
+      "location": "ดูสถานที่ในประกาศ",
+      "area": "unknown",
+      "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
+      "tags": [
+        "ค่ายสอวน.",
+        "สสวท."
+      ],
+      "reviewed": false,
+      "needsReview": true,
+      "checkedAt": "2026-12-18T12:58:35.558Z",
+      "fetchedAt": "2026-12-18T12:58:35.558Z",
+      "publishedAt": "2026-12-18T06:50:58.000Z",
+      "formats": [],
+      "officialURL": null,
+      "detailsCheckedAt": null
     }
   ],
   "sources": [
     {
       "status": "error",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
       "lastSuccess": "2026-10-19T03:01:16.968Z",
       "message": "อ่านต้นทางไม่สำเร็จ (อ่านฟีด CAMPHUB ไม่สำเร็จทุกช่องทาง) · เก็บข้อมูลเดิมและลองใหม่ในรอบถัดไป",
       "scanned": 0,
@@ -4986,8 +5016,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
-      "lastSuccess": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
+      "lastSuccess": "2026-12-18T12:58:35.558Z",
       "message": "อ่าน 10 ข่าว · นำเข้า/อัปเดต 6 รายการ",
       "scanned": 10,
       "imported": 6,
@@ -5001,8 +5031,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
-      "lastSuccess": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
+      "lastSuccess": "2026-12-18T12:58:35.558Z",
       "message": "อ่านประกาศต้นทางสำเร็จ",
       "scanned": 1,
       "imported": 0,
@@ -5016,8 +5046,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
-      "lastSuccess": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
+      "lastSuccess": "2026-12-18T12:58:35.558Z",
       "message": "อ่านประกาศต้นทางสำเร็จ",
       "scanned": 1,
       "imported": 0,
@@ -5031,8 +5061,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
-      "lastSuccess": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
+      "lastSuccess": "2026-12-18T12:58:35.558Z",
       "message": "อ่าน 98 ข่าว · นำเข้า/อัปเดต 61 รายการ",
       "scanned": 98,
       "imported": 61,
@@ -5061,8 +5091,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
-      "lastSuccess": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
+      "lastSuccess": "2026-12-18T12:58:35.558Z",
       "message": "อ่าน 12 ข่าว · นำเข้า/อัปเดต 6 รายการ",
       "scanned": 12,
       "imported": 6,
@@ -5076,7 +5106,7 @@
     },
     {
       "status": "error",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
       "lastSuccess": "2026-10-15T23:03:08.051Z",
       "message": "อ่านต้นทางไม่สำเร็จ (fetch failed) · เก็บข้อมูลเดิมและลองใหม่ในรอบถัดไป",
       "scanned": 0,
@@ -5091,8 +5121,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
-      "lastSuccess": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
+      "lastSuccess": "2026-12-18T12:58:35.558Z",
       "message": "อ่าน 4 ข่าว · นำเข้า/อัปเดต 3 รายการ",
       "scanned": 4,
       "imported": 3,
@@ -5106,8 +5136,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
-      "lastSuccess": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
+      "lastSuccess": "2026-12-18T12:58:35.558Z",
       "message": "อ่าน 0 ข่าว · นำเข้า/อัปเดต 0 รายการ",
       "scanned": 0,
       "imported": 0,
@@ -5122,7 +5152,7 @@
     },
     {
       "status": "error",
-      "lastAttempt": "2026-12-18T05:35:32.600Z",
+      "lastAttempt": "2026-12-18T12:58:35.558Z",
       "lastSuccess": "2026-12-16T08:41:42.885Z",
       "message": "อ่านต้นทางไม่สำเร็จ (fetch failed) · เก็บข้อมูลเดิมและลองใหม่ในรอบถัดไป",
       "scanned": 0,
@@ -5136,6 +5166,6 @@
       "description": "การประกวดโครงงานและการแข่งขันวิทย์–คณิตของคณะวิทยาศาสตร์ ม.อ."
     }
   ],
-  "lastSync": "2026-12-18T05:35:32.600Z",
+  "lastSync": "2026-12-18T12:58:35.558Z",
   "scheduleEnabled": true
 }
