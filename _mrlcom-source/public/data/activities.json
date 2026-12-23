@@ -29,7 +29,7 @@
       "reviewed": true,
       "needsReview": false,
       "checkedAt": "2026-10-12T06:05:00.000Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": null
     },
     {
@@ -61,7 +61,7 @@
       "reviewed": true,
       "needsReview": true,
       "checkedAt": "2026-10-12T06:05:00.000Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": null
     },
     {
@@ -966,7 +966,7 @@
       "organizer": "สำนักงานคณะกรรมการการศึกษาขั้นพื้นฐาน",
       "source": "contestwar",
       "url": "http://contestwar.com/contest/18061",
-      "category": "creative",
+      "category": "computer",
       "kind": "competition",
       "summary": "สำนักงานคณะกรรมการการศึกษาขั้นพื้นฐาน ขอเชิญนักเรียนมัธยมศึกษาตอนปลายในสังกัดโรงเรียนของ สพฐ. สมัครเข้าร่วมการ แข่งขันการใช้ AI เชิงสร้างสรรค์ \"AI Hackathon : My Future Community ชุมชนแห่งอนาคต\" ชิงทุนการศึกษามูลค่ากว่า 150,000 บาท พร้อมถ้วยรางวัล และโอกาสได้ใกล้ชิดกับกูรูในวงการ…",
       "levels": [
@@ -983,18 +983,14 @@
       "area": "unknown",
       "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
       "tags": [
-        "คอมพิวเตอร์/IT",
-        "ประกวดหนัง/ภาพยนตร์"
+        "คอมพิวเตอร์/IT"
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-01-25T17:00:00.000Z",
-      "formats": [
-        "video",
-        "design"
-      ],
+      "formats": [],
       "officialURL": "https://www.ndlp.go.th/hackathon#register",
       "detailsCheckedAt": "2026-12-23T06:13:58.960Z"
     },
@@ -1025,8 +1021,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-05-25T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/photo/?fbid=1287349039881258&set=a.563487375600765",
@@ -1055,8 +1051,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-04-09T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.nstda.or.th/spaceeducation/kibo-rpc-2025/?fbclid=IwY2xjawJkRMdleHRuA2FlbQIxMAABHkUA3OOZ8gDqbwfip-ksOI8Xk8xmvtync-3HcgSIvI06OoOBxsn5FUBz_9_O_aem_6pQzjLevO6czEzOORuNTOw",
@@ -1085,8 +1081,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-03-20T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.cmkl.ac.th/event/beyond-green-ai-for-a-thriving-future-innovation-pitch-competition",
@@ -1115,8 +1111,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-01-07T17:00:00.000Z",
       "formats": [],
       "officialURL": null,
@@ -1149,8 +1145,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-01-04T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://drive.google.com/file/d/1UGQtEcEY1FNBm5R3QmFj07csm1v-DYQ_/view",
@@ -1181,8 +1177,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "performance"
@@ -1215,8 +1211,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/photo?fbid=1486257000170735&set=a.453659543430491",
@@ -1247,8 +1243,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-12-15T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/PSATTH/posts/pfbid09jDYjZJ9wuGSYZ9QgHfxcpb5Xt6HGKfLQNb5QQFcp69d8WRto5ATJ1Qrqe1TwBcJl",
@@ -1277,8 +1273,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-11-05T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.nsm.or.th/nsm/th/node/55754?fbclid=IwY2xjawN5IaRleHRuA2FlbQIxMABicmlkETFNY0Fkc2J1a0U3RmUwVVRBc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHrSkDA9310-sqyV0bkKUA9Wu2XPmhJSPqyaQSKD_Z_AD7cvAuhQr4TKr7G86_aem_6gLRA1ROq9bhUCZXSWbIDg",
@@ -1309,8 +1305,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-08-13T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/profile.php?id=61577964853003",
@@ -1343,8 +1339,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-07-29T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/photo/?fbid=1022225653439539&set=a.546680147660761",
@@ -1377,8 +1373,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.nsm.or.th/nsm/th/node/8040",
@@ -1407,8 +1403,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-12-15T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.eventsonlinecenter.com/pttep_teenergy/?fbclid=IwY2xjawOt8S1leHRuA2FlbQIxMABicmlkETEyZUdRMHNwQjQzVXNsZTN6c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHmbpWy7x0SmxlASX143MHLBreQYEJ84x6GlAnDG908yRCg5Nsfh3uhc6n5we_aem_q0PZ91jZLwtVz3x4SJpjUQ",
@@ -1437,8 +1433,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-11-19T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://allied.tu.ac.th/30th/",
@@ -1467,8 +1463,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-08-28T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/ntspacequest/",
@@ -1499,8 +1495,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-08-28T17:00:00.000Z",
       "formats": [
         "design"
@@ -1531,8 +1527,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-07-29T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.tpak.or.th/th/public_details/954",
@@ -1561,8 +1557,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-07-29T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.jumpthailand.com/",
@@ -1591,8 +1587,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-06-25T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://linktr.ee/true_lab",
@@ -1622,8 +1618,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-16T17:00:00.000Z",
       "formats": [
         "video",
@@ -1655,8 +1651,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-06-25T17:00:00.000Z",
       "formats": [
         "animation"
@@ -1687,8 +1683,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-01-05T17:00:00.000Z",
       "formats": [
         "performance"
@@ -1721,8 +1717,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-01-30T17:00:00.000Z",
       "formats": [
         "performance"
@@ -1753,8 +1749,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -1785,8 +1781,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -1817,8 +1813,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "video"
@@ -1849,8 +1845,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "performance"
@@ -1885,8 +1881,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "video"
@@ -1922,8 +1918,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -1959,8 +1955,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -1993,8 +1989,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "photo"
@@ -2027,8 +2023,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -2054,13 +2050,11 @@
       "location": "ดูสถานที่ในประกาศ",
       "area": "unknown",
       "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
-      "tags": [
-        "ประกวดภาพถ่าย"
-      ],
+      "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-02T17:00:00.000Z",
       "formats": [
         "photo"
@@ -2089,8 +2083,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-01-25T17:00:00.000Z",
       "formats": [
         "design"
@@ -2128,8 +2122,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-12-17T17:00:00.000Z",
       "formats": [
         "video"
@@ -2162,8 +2156,8 @@
       "tags": [],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-12-16T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.facebook.com/photo/?fbid=1312112380958803&set=a.488674906635892",
@@ -2571,8 +2565,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-12T17:00:00.000Z",
       "formats": [
         "video"
@@ -2603,8 +2597,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "video"
@@ -2635,8 +2629,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "video",
@@ -2668,8 +2662,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-23T17:00:00.000Z",
       "formats": [
         "video"
@@ -2696,18 +2690,19 @@
       "area": "unknown",
       "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
       "tags": [
+        "ธุรกิจ",
         "ประกวดสื่อ"
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-01-25T17:00:00.000Z",
       "formats": [
         "video"
       ],
       "officialURL": "https://www.digilifechallenge.com/",
-      "detailsCheckedAt": "2026-12-08T02:16:01.927Z"
+      "detailsCheckedAt": "2026-12-23T14:01:53.713Z"
     },
     {
       "id": "auto-2d98eac",
@@ -2732,8 +2727,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-12-17T17:00:00.000Z",
       "formats": [
         "video",
@@ -2772,8 +2767,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-12-15T17:00:00.000Z",
       "formats": [
         "video"
@@ -2804,8 +2799,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-11-09T17:00:00.000Z",
       "formats": [
         "video"
@@ -2843,8 +2838,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-11-09T17:00:00.000Z",
       "formats": [
         "video"
@@ -2875,8 +2870,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-11-05T17:00:00.000Z",
       "formats": [],
       "officialURL": "https://www.britishcouncil.or.th/ielts-prize-2025",
@@ -2905,8 +2900,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-10-28T17:00:00.000Z",
       "formats": [
         "video"
@@ -2937,8 +2932,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-10-09T17:00:00.000Z",
       "formats": [
         "video",
@@ -2970,8 +2965,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-10-05T17:00:00.000Z",
       "formats": [
         "video"
@@ -3002,8 +2997,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-10-05T17:00:00.000Z",
       "formats": [
         "video"
@@ -3034,8 +3029,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-10-02T17:00:00.000Z",
       "formats": [
         "video"
@@ -3066,8 +3061,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2025-09-22T17:00:00.000Z",
       "formats": [
         "video"
@@ -3098,8 +3093,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -3130,8 +3125,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -3162,8 +3157,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-03-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -3194,8 +3189,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-11T17:00:00.000Z",
       "formats": [
         "design"
@@ -3226,8 +3221,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -3258,8 +3253,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-04T17:00:00.000Z",
       "formats": [
         "design"
@@ -3294,8 +3289,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-22T23:16:45.105Z",
-      "fetchedAt": "2026-12-22T23:16:45.105Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-09-04T04:06:11.000Z",
       "formats": [],
       "officialURL": null,
@@ -3326,8 +3321,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-22T23:16:45.105Z",
-      "fetchedAt": "2026-12-22T23:16:45.105Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-09-04T03:47:01.000Z",
       "formats": [],
       "officialURL": null,
@@ -3356,8 +3351,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-22T23:16:45.105Z",
-      "fetchedAt": "2026-12-22T23:16:45.105Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-09-04T03:31:31.000Z",
       "formats": [],
       "officialURL": null,
@@ -3582,15 +3577,19 @@
       "location": "ดูสถานที่ในประกาศ",
       "area": "unknown",
       "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
-      "tags": [],
+      "tags": [
+        "ประกวดพูด"
+      ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-02-11T17:00:00.000Z",
-      "formats": [],
+      "formats": [
+        "video"
+      ],
       "officialURL": "https://doca.rta.mi.th/news/announcement/2427",
-      "detailsCheckedAt": "2026-12-08T18:44:14.800Z"
+      "detailsCheckedAt": "2026-12-23T14:01:53.713Z"
     },
     {
       "id": "auto-b39bb21c",
@@ -4061,7 +4060,7 @@
       "url": "https://curiosity.nsm.or.th/index.php/th/node/8655",
       "category": "creative",
       "kind": "competition",
-      "summary": "เชิญชวน นักเรียนระดับมัธยมศึกษา ส่งผลงานเข้าร่วมประกวดแข่งขัน สร้างสรรค์ Infographic Innovation ภายใต้หัวข้อ “การประยุกต์ใช้เทคโนโลยีเพื่อสิ่งแวดล้อม” ปีที่4 ชิงเงินรางวัลรวม 4,000 บาท พร้อมโล่รางวัลและเกียรติบัตร (มีเกียรติบัตรเข้าร่วมฯสําหรับผู้สมัครทุกท่าน) . สามารถศึกษารายละเ…",
+      "summary": "15/09/2026 03/10/2026 สร้างสรรค์ Infographic Innovation ภายใต้หัวข้อ “การประยุกต์ใช้เทคโนโลยีเพื่อสิ่งแวดล้อม” สร้างสรรค์ Infographic Innovation Pagination Current page 1 learning center tag 2 learning center tag 3 learning center tag 4 learning center tag 5 learning center tag 6…",
       "levels": [],
       "deadline": null,
       "startDate": null,
@@ -4076,8 +4075,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-10-14T23:04:55.787Z",
-      "fetchedAt": "2026-10-14T23:04:55.787Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": null,
       "formats": [
         "design"
@@ -4564,8 +4563,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-16T08:41:42.885Z",
-      "fetchedAt": "2026-12-16T08:41:42.885Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": null,
       "formats": [
         "video"
@@ -4581,7 +4580,7 @@
       "url": "https://curiosity.nsm.or.th/index.php/th/node/8730",
       "category": "computer",
       "kind": "competition",
-      "summary": "depa ขอเชิญชวนผู้ที่สนใจ ร่วมส่งผลงานนวัตกรรมดิจิทัลเข้าประกวด “ASEAN Digital Awards 2027” สู่โอกาสเป็นตัวแทนประเทศไทยและก้าวสู่การเป็นผู้ชนะระดับอาเซียน . การแข่งขันแบ่งเป็น 6 ประเภท ได้แก่ - Public Sector - Private Sector - Digital Inclusivity - Digital Content - Digital Start-…",
+      "summary": "21/10/2026 31/10/2026 ขอเชิญชวนผู้ที่สนใจ ร่วมส่งผลงานนวัตกรรมดิจิทัลเข้าประกวด “ASEAN Digital Awards 2027” สู่โอกาสเป็นตัวแทนประเทศไทยและก้าวสู่การเป็นผู้ชนะระดับอาเซียน",
       "levels": [],
       "deadline": null,
       "startDate": null,
@@ -4596,8 +4595,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-16T08:41:42.885Z",
-      "fetchedAt": "2026-12-16T08:41:42.885Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": null,
       "formats": [],
       "officialURL": null,
@@ -4611,7 +4610,7 @@
       "url": "https://curiosity.nsm.or.th/index.php/th/node/8729",
       "category": "creative",
       "kind": "competition",
-      "summary": "กรมพัฒนาที่ดิน ขอเชิญร่วมประกวดภาพถ่ายวันดินโลก 2569 (World Soil Day 2026) ในหัวข้อ “Tackle Soil Compaction, Boost Food Production พลิกฟื้นดินดาน เพิ่มผลผลิตอาหาร สานชีวิตยั่งยืน” ชิงเงินรางวัลรวม 70,000 บาท - รายละเอียดเพิ่มเติม คลิก https://fotoinfo.online/ประกวดภาพถ่ายวันดินโล…",
+      "summary": "21/10/2026 23/11/2026 ขอเชิญร่วมประกวดภาพถ่ายวันดินโลก 2569 (World Soil Day 2026) Tackle Soil Compaction, Boost Food Production",
       "levels": [],
       "deadline": null,
       "startDate": null,
@@ -4626,8 +4625,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-16T08:41:42.885Z",
-      "fetchedAt": "2026-12-16T08:41:42.885Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": null,
       "formats": [
         "photo"
@@ -4754,8 +4753,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-11-23T08:08:13.000Z",
       "formats": [],
       "officialURL": null,
@@ -4785,8 +4784,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-11-27T03:37:48.000Z",
       "formats": [],
       "officialURL": null,
@@ -4879,8 +4878,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-16T08:41:42.885Z",
-      "fetchedAt": "2026-12-16T08:41:42.885Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": null,
       "formats": [
         "photo"
@@ -4911,8 +4910,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-16T08:41:42.885Z",
-      "fetchedAt": "2026-12-16T08:41:42.885Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": null,
       "formats": [
         "design"
@@ -4947,8 +4946,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-12-16T17:00:00.000Z",
       "formats": [
         "design"
@@ -4980,8 +4979,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-12-18T06:50:58.000Z",
       "formats": [],
       "officialURL": null,
@@ -5078,8 +5077,8 @@
       ],
       "reviewed": false,
       "needsReview": true,
-      "checkedAt": "2026-12-23T06:13:58.960Z",
-      "fetchedAt": "2026-12-23T06:13:58.960Z",
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
       "publishedAt": "2026-12-22T03:32:35.000Z",
       "formats": [],
       "officialURL": null,
@@ -5114,12 +5113,76 @@
       "formats": [],
       "officialURL": null,
       "detailsCheckedAt": null
+    },
+    {
+      "id": "auto-8e7341a7",
+      "title": "ไม่มีพื้นฐานก็สร้างแอปด้วย AI ได้! โอกาสทองของนักศึกษาสายลุยมาถึงแล้ว!",
+      "organizer": "ดูผู้จัดในประกาศต้นทาง",
+      "source": "nsm",
+      "url": "https://curiosity.nsm.or.th/index.php/th/node/8838",
+      "category": "computer",
+      "kind": "competition",
+      "summary": "สป.อว. จับมือ บริษัท บิทคับ แล็บส์ จำกัด เปิดตัวโครงการ AI Young Talent Accelerator โครงการบ่มเพาะและแข่งขันสร้างสรรค์นวัตกรรมปัญญาประดิษฐ์รุ่นใหม่ ที่จะมาปลดล็อกศักยภาพและสอนคุณใช้ Generative AI & Prompt Engineering เพื่อสร้างแอปพลิเคชันแก้ปัญหาสังคมได้จริง! สิ่งที่คุณจะได้รับจา…",
+      "levels": [],
+      "deadline": "2026-12-26",
+      "startDate": null,
+      "endDate": null,
+      "fee": null,
+      "feeNote": "ตรวจสอบค่าใช้จ่ายในประกาศ",
+      "location": "ดูสถานที่ในประกาศ",
+      "area": "unknown",
+      "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
+      "tags": [
+        "วิทยาศาสตร์"
+      ],
+      "reviewed": false,
+      "needsReview": true,
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
+      "publishedAt": null,
+      "formats": [],
+      "officialURL": null,
+      "detailsCheckedAt": null
+    },
+    {
+      "id": "auto-847331e9",
+      "title": "ชวนน้อง ๆ มา เล่าวิทย์ให้ว้าว กับเรื่องราวที่สนใจใน 3 นาที!",
+      "organizer": "ดูผู้จัดในประกาศต้นทาง",
+      "source": "nsm",
+      "url": "https://curiosity.nsm.or.th/index.php/th/node/8836",
+      "category": "science",
+      "kind": "competition",
+      "summary": "อพวช. ร่วมกับ องค์การความร่วมมือระหว่างประเทศของเยอรมัน (Deutsche Gesellschaft für Internationale Zusammenarbeit, GIZ) เชิญชวนน้อง ๆ เข้าร่วมการแข่งขัน ‘SiT Talks: Science Talks inspired by Teen 2027 for Rice Farming and Sustainability’ 📍เปิดรับสมัครแล้วตั้งแต่วันนี้ - 15 ก.พ. 7…",
+      "levels": [
+        "ม.4",
+        "ม.5",
+        "ม.6"
+      ],
+      "deadline": null,
+      "startDate": null,
+      "endDate": null,
+      "fee": null,
+      "feeNote": "ตรวจสอบค่าใช้จ่ายในประกาศ",
+      "location": "ดูสถานที่ในประกาศ",
+      "area": "unknown",
+      "team": "ตรวจสอบจำนวนสมาชิกกับผู้จัด",
+      "tags": [
+        "วิทยาศาสตร์"
+      ],
+      "reviewed": false,
+      "needsReview": true,
+      "checkedAt": "2026-12-23T14:01:53.713Z",
+      "fetchedAt": "2026-12-23T14:01:53.713Z",
+      "publishedAt": null,
+      "formats": [],
+      "officialURL": null,
+      "detailsCheckedAt": null
     }
   ],
   "sources": [
     {
       "status": "error",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
       "lastSuccess": "2026-10-19T03:01:16.968Z",
       "message": "อ่านต้นทางไม่สำเร็จ (อ่านฟีด CAMPHUB ไม่สำเร็จทุกช่องทาง) · เก็บข้อมูลเดิมและลองใหม่ในรอบถัดไป",
       "scanned": 0,
@@ -5144,8 +5207,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
-      "lastSuccess": "2026-12-23T06:13:58.960Z",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
+      "lastSuccess": "2026-12-23T14:01:53.713Z",
       "message": "อ่าน 10 ข่าว · นำเข้า/อัปเดต 4 รายการ",
       "scanned": 10,
       "imported": 4,
@@ -5159,8 +5222,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
-      "lastSuccess": "2026-12-23T06:13:58.960Z",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
+      "lastSuccess": "2026-12-23T14:01:53.713Z",
       "message": "อ่านประกาศต้นทางสำเร็จ",
       "scanned": 1,
       "imported": 0,
@@ -5174,8 +5237,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
-      "lastSuccess": "2026-12-23T06:13:58.960Z",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
+      "lastSuccess": "2026-12-23T14:01:53.713Z",
       "message": "อ่านประกาศต้นทางสำเร็จ",
       "scanned": 1,
       "imported": 0,
@@ -5189,8 +5252,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
-      "lastSuccess": "2026-12-23T06:13:58.960Z",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
+      "lastSuccess": "2026-12-23T14:01:53.713Z",
       "message": "อ่าน 98 ข่าว · นำเข้า/อัปเดต 61 รายการ",
       "scanned": 98,
       "imported": 61,
@@ -5219,8 +5282,8 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
-      "lastSuccess": "2026-12-23T06:13:58.960Z",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
+      "lastSuccess": "2026-12-23T14:01:53.713Z",
       "message": "อ่าน 12 ข่าว · นำเข้า/อัปเดต 8 รายการ",
       "scanned": 12,
       "imported": 8,
@@ -5234,7 +5297,7 @@
     },
     {
       "status": "error",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
       "lastSuccess": "2026-10-15T23:03:08.051Z",
       "message": "อ่านต้นทางไม่สำเร็จ (fetch failed) · เก็บข้อมูลเดิมและลองใหม่ในรอบถัดไป",
       "scanned": 0,
@@ -5249,11 +5312,11 @@
     },
     {
       "status": "success",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
-      "lastSuccess": "2026-12-23T06:13:58.960Z",
-      "message": "อ่าน 0 ข่าว · นำเข้า/อัปเดต 0 รายการ · อ่าน RSS ไม่ได้",
-      "scanned": 0,
-      "imported": 0,
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
+      "lastSuccess": "2026-12-23T14:01:53.713Z",
+      "message": "อ่าน 4 ข่าว · นำเข้า/อัปเดต 3 รายการ",
+      "scanned": 4,
+      "imported": 3,
       "id": "ysc",
       "name": "YSC · สวทช.",
       "url": "https://www.nstda.or.th/ysc/",
@@ -5263,10 +5326,10 @@
       "description": "โครงงานนักวิทยาศาสตร์รุ่นเยาว์ ตรวจหน้ารับสมัครซ้ำแม้ข่าวไม่อยู่ใน RSS ล่าสุด"
     },
     {
-      "status": "error",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
-      "lastSuccess": "2026-12-22T23:16:45.105Z",
-      "message": "อ่านต้นทางไม่สำเร็จ (Unexpected token '<', \"<!doctype \"... is not valid JSON) · เก็บข้อมูลเดิมและลองใหม่ในรอบถัดไป",
+      "status": "success",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
+      "lastSuccess": "2026-12-23T14:01:53.713Z",
+      "message": "อ่าน 0 ข่าว · นำเข้า/อัปเดต 0 รายการ",
       "scanned": 0,
       "imported": 0,
       "id": "nsc",
@@ -5280,7 +5343,7 @@
     },
     {
       "status": "error",
-      "lastAttempt": "2026-12-23T06:13:58.960Z",
+      "lastAttempt": "2026-12-23T14:01:53.713Z",
       "lastSuccess": "2026-12-16T08:41:42.885Z",
       "message": "อ่านต้นทางไม่สำเร็จ (fetch failed) · เก็บข้อมูลเดิมและลองใหม่ในรอบถัดไป",
       "scanned": 0,
@@ -5294,6 +5357,6 @@
       "description": "การประกวดโครงงานและการแข่งขันวิทย์–คณิตของคณะวิทยาศาสตร์ ม.อ."
     }
   ],
-  "lastSync": "2026-12-23T06:13:58.960Z",
+  "lastSync": "2026-12-23T14:01:53.713Z",
   "scheduleEnabled": true
 }
